@@ -1,0 +1,15 @@
+
+services:
+  - type: web
+    name: instapro
+    runtime: docker
+    plan: free
+    healthCheckPath: /health
+    envVars:
+      - key: PYTHON_VERSION
+        value: "3.11"
+      - key: MAX_DOWNLOAD_MB
+        value: "200"
+      - key: DOWNLOAD_TTL_HOURS
+        value: "2"
+        
